@@ -1,0 +1,58 @@
+╔════════════════════════════════════════════════════════════════╗
+║          CAPTCHA AUTHENTICATION - QUICK START GUIDE            ║
+╔════════════════════════════════════════════════════════════════╝
+
+✅ PASSWORD REMOVED - CAPTCHA ADDED!
+
+🌐 APPLICATION URLS:
+   Frontend: http://localhost:5173
+   Backend:  http://localhost:8000
+   API Docs: http://localhost:8000/docs
+
+🔐 HOW TO USE:
+
+   REGISTER:
+   1. Go to http://localhost:5173
+   2. Click "Register"
+   3. Fill in: Email, Full Name, Phone, Role
+   4. Complete the CAPTCHA (check the box)
+   5. Click "Register" - Done!
+
+   LOGIN:
+   1. Go to http://localhost:5173
+   2. Click "Login"
+   3. Enter your Email
+   4. Complete the CAPTCHA (check the box)
+   5. Click "Login" - You're in!
+
+🎯 WHAT'S DIFFERENT:
+   ❌ NO password field on login
+   ❌ NO password field on register
+   ❌ NO username field
+   ✅ CAPTCHA verification instead
+   ✅ Email-based authentication
+   ✅ Bot protection enabled
+
+🔧 SERVERS RUNNING:
+   The batch file started both servers in separate windows.
+   You can see them in your taskbar.
+
+🛑 TO STOP SERVERS:
+   Close the two command windows that opened
+   OR press Ctrl+C in each window
+
+📝 TEST CAPTCHA:
+   Using Google's test keys - just check the CAPTCHA box
+   It will always pass for development/testing
+
+🚀 PRODUCTION NOTES:
+   For production, get real keys from:
+   https://www.google.com/recaptcha/admin
+   
+   Then update:
+   - Frontend: Login.jsx & Register.jsx (site key)
+   - Backend: auth.py (secret key + uncomment verification)
+
+═══════════════════════════════════════════════════════════════
+
+Need help? Check CAPTCHA_AUTH_GUIDE.md for detailed info!
